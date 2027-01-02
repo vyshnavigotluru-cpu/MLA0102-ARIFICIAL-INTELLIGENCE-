@@ -1,0 +1,22 @@
+
+locations = ['A', 'B', 'C', 'D', 'E']
+
+hidden = ['B', 'D']
+visited = []
+
+current = 'A'
+
+print("Search Agent Started")
+
+for place in locations:
+    print("\nCurrent Location:", place)
+
+    if place in hidden:
+        print("Information unavailable")
+    else:
+        print("Location is visible")
+
+    visited.append(place)
+
+print("\nVisited Locations:", visited)
+print("Search Completed")
